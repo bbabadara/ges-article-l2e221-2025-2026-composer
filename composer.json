@@ -2,7 +2,7 @@
     "name": "bbaba/ges-article-l2e221-2025-2026",
     "autoload": {
         "psr-4": {
-            "App \\": "src/"
+            "App\\": "src/"
         }
     },
     "authors": [
