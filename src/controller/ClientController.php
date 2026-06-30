@@ -9,6 +9,7 @@ class ClientController{
     }
     public function index(){
         $clients = $this->cl->getAllClient();
+        $client1 =$this->cl->getAll();
         require_once '../view/clients/index.php';
     }
 }
